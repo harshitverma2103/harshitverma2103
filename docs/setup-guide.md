@@ -32,7 +32,7 @@ The workflow runs daily at 02:23 UTC. Both the cron schedule and the manual run 
 
 - Edit `README.md` for experience, featured projects, and contact links. Check project code and workflow files before describing new capabilities.
 - Edit `assets/header.svg` and `assets/footer.svg` for the hero and footer. Keep the SVG text alternatives and README alt text aligned with the visible copy.
-- The workflow updates `assets/contribution-activity.svg`, `assets/contribution-snake.svg`, and `assets/contribution-snake-dark.svg`. Make chart changes in `scripts/render-activity.py` and snake palette changes in `.github/workflows/snake.yml`.
+- The workflow updates `assets/contribution-activity.svg`, `assets/contribution-snake.svg`, and `assets/contribution-snake-dark.svg`. Make chart changes in `scripts/render-activity.mjs` and snake palette changes in `.github/workflows/snake.yml`.
 - The README badges use Komarev and Shields.io. The counter reports badge requests as counted by the provider.
 - Technology artwork is stored locally and comes from [Skill Icons](https://github.com/tandpfun/skill-icons) and [Playwright](https://playwright.dev/). The footer adapts a wave from [Capsule Render](https://github.com/kyechan99/capsule-render). The snake animation uses [Platane/snk](https://github.com/Platane/snk).
 - If a service returns an error image, check its URL in the README and check the provider. The weekly contribution chart stays available as a repository asset.

@@ -33,13 +33,20 @@ jobs:
       - name: Render the weekly activity chart
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/render-activity.py --username harshitverma2103 --output assets/contribution-activity.svg
+        run: node scripts/render-activity.mjs --username harshitverma2103 --output assets/contribution-activity.svg
 
       - name: Validate and publish SVGs
         shell: bash
         run: |
           files=(assets/contribution-snake.svg assets/contribution-snake-dark.svg assets/contribution-activity.svg)
-          python3 -c 'import sys, xml.etree.ElementTree as ET; assert all(ET.parse(file).getroot().tag == "{http://www.w3.org/2000/svg}svg" for file in sys.argv[1:])' "${files[@]}"
+          if ! command -v xmllint >/dev/null; then
+            sudo apt-get update
+            sudo apt-get install -y libxml2-utils
+          fi
+          for file in "${files[@]}"; do
+            svg_root=$(xmllint --nonet --xpath 'boolean(/*[local-name()="svg" and namespace-uri()="http://www.w3.org/2000/svg"])' "$file")
+            test "$svg_root" = true
+          done
           git add -- "${files[@]}"
           if git diff --cached --quiet; then
             exit 0
