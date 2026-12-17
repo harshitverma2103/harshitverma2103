@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 188" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg">
+      <stop stop-color="#1b1937"/><stop offset="1" stop-color="#261b43"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#8389e4"/><stop offset="1" stop-color="#c090ef"/>
+    </linearGradient>
+    <pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <path d="M22 0H0v22" fill="none" stroke="#c3a8e5" stroke-opacity=".17"/>
+    </pattern>
+    <clipPath id="panel"><rect x="1" y="1" width="818" height="186" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#panel)">
+    <rect width="820" height="188" fill="url(#bg)"/>
+    <rect x="38" width="744" height="188" fill="url(#grid)"/>
+    <path d="M301 94h73m76 0h68" fill="none" stroke="#b1a2ec" stroke-opacity=".56" stroke-width="2" stroke-dasharray="5 6"/>
+    <rect x="45" y="30" width="256" height="128" rx="13" fill="#1a1c39" stroke="#7267a9"/>
+    <path d="M45 62h256" stroke="#7267a9"/>
+    <g fill="#b6a5eb"><circle cx="63" cy="46" r="2.5"/><circle cx="73" cy="46" r="2.5"/><circle cx="83" cy="46" r="2.5"/></g>
+    <text x="65" y="91" fill="#cfc4ea" font-family="system-ui, sans-serif" font-size="19">Category</text>
+    <rect x="64" y="104" width="215" height="36" rx="8" fill="#392e5e" stroke="#ae97ee"/>
+    <path d="m80 122 4 4 8-9" fill="none" stroke="#cfb9ff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="103" y="129" fill="#f2ecff" font-family="system-ui, sans-serif" font-size="21" font-weight="660">Power Tools</text>
+
+    <circle cx="410" cy="94" r="34" fill="#382d60" stroke="url(#edge)"/>
+    <path d="M396 94h27m-9-9 9 9-9 9" fill="none" stroke="#d7c5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <rect x="518" y="30" width="256" height="128" rx="13" fill="#241c3f" stroke="#906abd"/>
+    <text x="542" y="76" fill="#d6c7ed" font-family="system-ui, sans-serif" font-size="19">Expected first product</text>
+    <path d="M542 91h205" stroke="#665285"/>
+    <text x="542" y="125" fill="#f5eeff" font-family="system-ui, sans-serif" font-size="25" font-weight="680">Sheet Sander</text>
+    <circle cx="724" cy="117" r="16" fill="#483365"/>
+    <path d="m716 117 6 6 10-11" fill="none" stroke="#ddc8ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="1" y="1" width="818" height="186" rx="16" fill="none" stroke="url(#edge)" stroke-opacity=".7"/>
+</svg>

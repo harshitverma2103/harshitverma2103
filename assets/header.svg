@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" role="img" aria-labelledby="title desc">
+  <title id="title">Harshit Verma</title>
+  <desc id="desc">QA Automation Engineer | SDET. Reliable tests. Confident releases. Three illustrated checks for UI, API, and data light up in sequence.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#080f24"/><stop offset=".58" stop-color="#101839"/><stop offset="1" stop-color="#21163f"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#457cc0"/><stop offset=".52" stop-color="#514b9a"/><stop offset="1" stop-color="#9567e5"/>
+    </linearGradient>
+    <linearGradient id="glass" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#243158"/><stop offset="1" stop-color="#1b2044"/>
+    </linearGradient>
+    <linearGradient id="signal">
+      <stop stop-color="#7de1ff"/><stop offset=".55" stop-color="#a3b5ff"/><stop offset="1" stop-color="#c198ff"/>
+    </linearGradient>
+    <radialGradient id="halo">
+      <stop stop-color="#8066ff" stop-opacity=".32"/><stop offset="1" stop-color="#8066ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blue">
+      <stop stop-color="#3768cf" stop-opacity=".22"/><stop offset="1" stop-color="#3768cf" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse">
+      <path d="M25 0H0v25" fill="none" stroke="#c4cdff" stroke-opacity=".11"/>
+    </pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="878" height="348" rx="25"/></clipPath>
+    <clipPath id="typing"><rect class="type-mask" x="53" y="221" width="520" height="37"/></clipPath>
+    <path id="check" d="m-6 0 4 4 8-9" fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </defs>
+  <style>
+    .type-mask { animation: type 2.05s steps(35, end) .18s both; }
+    .signal { stroke-dasharray: 310; animation: trace 2.6s ease-in-out .1s both; }
+    .gate { animation: confirm .55s ease-out both; }
+    .ui { animation-delay: .72s; }
+    .api { animation-delay: 1.34s; }
+    .data { animation-delay: 1.96s; }
+    .halo { animation: illuminate 3s ease-out both; }
+
+    @keyframes type { from { width: 0; } to { width: 520px; } }
+    @keyframes trace { from { stroke-dashoffset: 310; } to { stroke-dashoffset: 0; } }
+    @keyframes confirm { from { opacity: .12; } to { opacity: 1; } }
+    @keyframes illuminate { from { opacity: .42; } to { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .type-mask, .signal, .gate, .halo { animation: none; }
+    }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="880" height="350" fill="url(#panel)"/>
+    <ellipse class="halo" cx="719" cy="161" rx="272" ry="239" fill="url(#halo)"/>
+    <ellipse cx="82" cy="312" rx="460" ry="145" fill="url(#blue)"/>
+    <path d="M557 0h323v350H506l51-62z" fill="url(#grid)"/>
+    <path d="M547 0v74m0 179v33l-51 64m59-37h325m-299-276h299"
+          fill="none" stroke="#a4a3f7" stroke-opacity=".19"/>
+
+    <g fill="none" stroke="#7987c8" stroke-width="1.5" stroke-opacity=".65">
+      <path d="M562 175h30m0 0v-67h37m-37 67h37m-37 0v67h37"/>
+      <path d="M811 108h15l52 52m-67 15h67m-67 67h15l52-52" stroke-opacity=".37"/>
+    </g>
+    <path class="signal" d="M562 175h30v-67h37m-37 67h37m-37 0v67h37" fill="none" stroke="url(#signal)" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="562" cy="175" r="5" fill="#9edaff"/>
+    <g fill="#111a36" stroke="#8c9ada" stroke-width="1.5">
+      <circle cx="592" cy="108" r="3"/><circle cx="592" cy="175" r="3"/><circle cx="592" cy="242" r="3"/>
+    </g>
+
+    <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="20" font-weight="650" letter-spacing="1">
+      <g>
+        <rect x="629" y="83" width="182" height="50" rx="12" fill="url(#glass)" stroke="#5e74ad"/>
+        <path d="M647 101h19v13h-19zM648 105h17" fill="none" stroke="#92dafe" stroke-width="1.6" stroke-linejoin="round"/>
+        <text x="680" y="115" fill="#edf3ff">UI</text>
+        <g class="gate ui"><circle cx="787" cy="108" r="12" fill="#204667"/><use href="#check" x="787" y="108" stroke="#9de8ff"/></g>
+      </g>
+      <g>
+        <rect x="629" y="150" width="182" height="50" rx="12" fill="url(#glass)" stroke="#6974b9"/>
+        <path d="m652 170-5 5 5 5m9-10 5 5-5 5m-3-13-3 16" fill="none" stroke="#a9b6ff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="680" y="182" fill="#edf3ff">API</text>
+        <g class="gate api"><circle cx="787" cy="175" r="12" fill="#2c3f76"/><use href="#check" x="787" y="175" stroke="#b3c3ff"/></g>
+      </g>
+      <g>
+        <rect x="629" y="217" width="182" height="50" rx="12" fill="url(#glass)" stroke="#7d68b4"/>
+        <ellipse cx="656" cy="236" rx="9" ry="3" fill="none" stroke="#c3a4ff" stroke-width="1.6"/>
+        <path d="M647 236v12c0 4 18 4 18 0v-12m-18 6c0 4 18 4 18 0" fill="none" stroke="#c3a4ff" stroke-width="1.6"/>
+        <text x="680" y="249" fill="#edf3ff">DATA</text>
+        <g class="gate data"><circle cx="787" cy="242" r="12" fill="#443672"/><use href="#check" x="787" y="242" stroke="#d0b5ff"/></g>
+      </g>
+    </g>
+    <path d="M54 280h64" stroke="url(#signal)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <rect x="1" y="1" width="878" height="348" rx="25" fill="none" stroke="url(#edge)" stroke-width="1.75"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="49" y="151" fill="#f5f6ff" font-size="75" font-weight="740" letter-spacing="-4">Harshit Verma</text>
+    <text x="53" y="199" fill="#d4d0ff" font-size="31" font-weight="620">QA Automation Engineer | SDET</text>
+    <text x="53" y="246" fill="#aee0ff" font-size="23" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" clip-path="url(#typing)">Reliable tests. Confident releases.</text>
+  </g>
+</svg>

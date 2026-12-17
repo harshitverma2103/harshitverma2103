@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 170" role="img" aria-labelledby="title">
+  <title id="title">Building better software, one test at a time.</title>
+  <defs>
+    <linearGradient id="panel">
+      <stop stop-color="#0B132A"/>
+      <stop offset=".55" stop-color="#151738"/>
+      <stop offset="1" stop-color="#21163E"/>
+    </linearGradient>
+    <linearGradient id="edge">
+      <stop stop-color="#376EBC"/>
+      <stop offset=".52" stop-color="#5954AA"/>
+      <stop offset="1" stop-color="#A263E6"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0%" x2="100%">
+      <stop stop-color="#35A7FF"/>
+      <stop offset=".55" stop-color="#6655F0"/>
+      <stop offset="1" stop-color="#9B58EE"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;25 .5 .5;0 .5 .5" dur="4.8s"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="878" height="168" rx="22"/></clipPath>
+  </defs>
+  <rect x="1" y="1" width="878" height="168" rx="22" fill="url(#panel)"/>
+  <g clip-path="url(#frame)">
+    <g transform="translate(0 169) scale(1.030445 -1)">
+      <path d="M0 0L 0 0Q 213.5 40 427 10T 854 35L 854 0 Z" fill="url(#wave)" opacity="0.38">
+        <animate attributeName="d" dur="4.8s" values="M0 0L 0 0Q 213.5 40 427 10T 854 35L 854 0 Z;M0 0L 0 25Q 213.5 40 427 20T 854 10L 854 0 Z;M0 0L 0 45Q 213.5 15 427 45T 854 10L 854 0 Z;M0 0L 0 0Q 213.5 40 427 10T 854 35L 854 0 Z"/>
+      </path>
+      <path d="M0 0L 0 15Q 213.5 60 427 30T 854 40L 854 0 Z" fill="url(#wave)" opacity="0.44">
+        <animate attributeName="d" dur="4.8s" values="M0 0L 0 15Q 213.5 60 427 30T 854 40L 854 0 Z;M0 0L 0 30Q 213.5 0 427 0T 854 20L 854 0 Z;M0 0L 0 25Q 213.5 5 427 30T 854 45L 854 0 Z;M0 0L 0 15Q 213.5 60 427 30T 854 40L 854 0 Z"/>
+      </path>
+    </g>
+  </g>
+  <rect x="1" y="1" width="878" height="168" rx="22" fill="none" stroke="url(#edge)" stroke-width="1.75"/>
+  <text x="440" y="90" text-anchor="middle" fill="#F1EEFF" font-family="system-ui, -apple-system, Segoe UI, sans-serif"
+        font-size="36" font-weight="650" letter-spacing="-.8">Building better software, one test at a time.</text>
+</svg>

@@ -1,0 +1,50 @@
+name: Refresh contribution graphics
+
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: profile-contribution-graphics
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'harshitverma2103/harshitverma2103' && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+
+      - name: Generate light and dark contribution snakes
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: harshitverma2103
+          outputs: |
+            assets/contribution-snake.svg?palette=github-light&color_snake=%235C3ED8&color_dots=%23E8EAF6,%23CDD2FF,%239C9BFF,%236B66EE,%234338B4
+            assets/contribution-snake-dark.svg?palette=github-dark&color_snake=%23A9D9FF&color_dots=%23212742,%233C4079,%235E55BB,%238071E9,%23B8A1FF
+
+      - name: Render the weekly activity chart
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/render-activity.py --username harshitverma2103 --output assets/contribution-activity.svg
+
+      - name: Validate and publish SVGs
+        shell: bash
+        run: |
+          files=(assets/contribution-snake.svg assets/contribution-snake-dark.svg assets/contribution-activity.svg)
+          python3 -c 'import sys, xml.etree.ElementTree as ET; assert all(ET.parse(file).getroot().tag == "{http://www.w3.org/2000/svg}svg" for file in sys.argv[1:])' "${files[@]}"
+          git add -- "${files[@]}"
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh contribution graphics'
+          git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"
