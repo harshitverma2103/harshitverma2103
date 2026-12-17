@@ -5,7 +5,6 @@
 <p align="center">
   <a href="#featured-projects">Featured projects</a> &nbsp;·&nbsp;
   <a href="#technology-showcase">Technology</a> &nbsp;·&nbsp;
-  <a href="#github-analytics">GitHub analytics</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
 

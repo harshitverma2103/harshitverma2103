@@ -24,7 +24,7 @@ Open a pull request from `animated-profile` into `main`. Check the rendered READ
 1. Open the profile repository’s **Actions** tab and enable Actions if GitHub prompts you.
 2. Select **Refresh contribution graphics**, choose **Run workflow**, and select the default branch.
 3. Open the run and confirm that it generates both snake SVGs, renders the activity chart, and completes the publish step. If the generated files match the tracked copies, the publish step exits without a new commit.
-4. Visit [the GitHub profile](https://github.com/harshitverma2103) in light and dark mode. Expand **Play the contribution snake** and check that the appropriate image loads. Open the page on a phone and check the project cards and contact link.
+4. Check the [light snake](../assets/contribution-snake.svg), [dark snake](../assets/contribution-snake-dark.svg), and [weekly activity chart](../assets/contribution-activity.svg) in the repository. Visit [the public profile](https://github.com/harshitverma2103) on a phone and check the project cards and contact link.
 
 The workflow runs daily at 02:23 UTC. Both the cron schedule and the manual run use the default branch. The job uses the repository’s built-in `GITHUB_TOKEN` with `contents: write` to commit three SVGs to the same branch the README reads. A branch rule or repository policy that blocks bot pushes will block the publish step. Check the job log if the assets stay unchanged. GitHub may disable a public repository’s scheduled workflows after 60 days without activity. [Scheduled workflow documentation](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
@@ -33,6 +33,6 @@ The workflow runs daily at 02:23 UTC. Both the cron schedule and the manual run 
 - Edit `README.md` for experience, featured projects, and contact links. Check project code and workflow files before describing new capabilities.
 - Edit `assets/header.svg` and `assets/footer.svg` for the hero and footer. Keep the SVG text alternatives and README alt text aligned with the visible copy.
 - The workflow updates `assets/contribution-activity.svg`, `assets/contribution-snake.svg`, and `assets/contribution-snake-dark.svg`. Make chart changes in `scripts/render-activity.py` and snake palette changes in `.github/workflows/snake.yml`.
-- The live analytics and badges use GitHub Readme Stats, GitHub Streak Stats, Komarev, and Shields.io. The counter reports badge requests as counted by the provider. The language chart measures repository code volume.
+- The README badges use Komarev and Shields.io. The counter reports badge requests as counted by the provider.
 - Technology artwork is stored locally and comes from [Skill Icons](https://github.com/tandpfun/skill-icons) and [Playwright](https://playwright.dev/). The footer adapts a wave from [Capsule Render](https://github.com/kyechan99/capsule-render). The snake animation uses [Platane/snk](https://github.com/Platane/snk).
 - If a service returns an error image, check its URL in the README and check the provider. The weekly contribution chart stays available as a repository asset.
