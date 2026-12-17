@@ -52,12 +52,9 @@
   >
 </p>
 
-<p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=harshitverma2103&theme=github-compact&hide_border=true"
-    alt="GitHub contribution activity graph"
-  >
-</p>
+## Contributions
+
+GitHub displays your contribution calendar directly on your profile below this README.
 
 ## Contact
 
