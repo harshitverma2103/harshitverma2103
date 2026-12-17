@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 272" role="img" aria-labelledby="title desc">
   <title id="title">Weekly contribution activity</title>
-  <desc id="desc">Weekly public contributions from 20 Sep to 17 Dec. Weekly totals: 1, 0, 0, 0, 0, 0, 0, 0, 3, 4, 11, 3, 10.</desc>
+  <desc id="desc">Weekly public contributions from 20 Sep to 17 Dec. Weekly totals: 1, 0, 0, 0, 0, 0, 0, 0, 3, 4, 11, 3, 11.</desc>
   <defs>
     <linearGradient id="bar" x1="0" x2="0" y1="0" y2="1">
       <stop stop-color="#A6AAFF"/><stop offset="1" stop-color="#6653D8"/>
@@ -12,7 +12,7 @@
   <rect x="1" y="1" width="878" height="270" rx="20" fill="#101427" stroke="url(#edge)" stroke-width="1.5"/>
   <g font-family="system-ui, -apple-system, Segoe UI, sans-serif" fill="#CDD8F7">
     <text x="34" y="51" font-size="33" font-weight="680" fill="#E7E3FF">Weekly contribution activity</text>
-    <text x="35" y="81" font-size="22">32 public contributions · 20 Sep–17 Dec</text>
+    <text x="35" y="81" font-size="22">33 public contributions · 20 Sep–17 Dec</text>
     <text x="67" y="111" text-anchor="end" font-size="19">11</text>
     <text x="67" y="230" text-anchor="end" font-size="19">0</text>
     <text x="85" y="251" font-size="18">20 Sep</text>
@@ -32,6 +32,6 @@
     <rect x="576.54" y="180.00" width="42.62" height="44.00" rx="4" fill="url(#bar)" opacity="1"><title>2026-11-22 to 2026-11-28: 4 contributions</title></rect>
     <rect x="631.15" y="103.00" width="42.62" height="121.00" rx="4" fill="url(#bar)" opacity="1"><title>2026-11-29 to 2026-12-05: 11 contributions</title></rect>
     <rect x="685.77" y="191.00" width="42.62" height="33.00" rx="4" fill="url(#bar)" opacity="1"><title>2026-12-06 to 2026-12-12: 3 contributions</title></rect>
-    <rect x="740.38" y="114.00" width="42.62" height="110.00" rx="4" fill="url(#bar)" opacity="1"><title>2026-12-13 to 2026-12-17: 10 contributions</title></rect>
+    <rect x="740.38" y="103.00" width="42.62" height="121.00" rx="4" fill="url(#bar)" opacity="1"><title>2026-12-13 to 2026-12-17: 11 contributions</title></rect>
   </g>
 </svg>
